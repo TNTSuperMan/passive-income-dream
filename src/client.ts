@@ -26,6 +26,7 @@ class OllamaWithQueue {
             const { promise, resolve } = Promise.withResolvers();
             this.onEnqueue = resolve;
             await promise;
+            this.onEnqueue = null;
         }
     }
 
