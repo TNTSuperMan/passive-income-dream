@@ -1,3 +1,6 @@
 import "./database";
+import { client } from "./client";
 
-console.log("Hello via Bun!");
+// TODO: startup script here
+
+await client.run();
